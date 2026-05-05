@@ -13,7 +13,7 @@ import numpy as np
 import math
 import time
 
-STOP_DISTANCE    = 0.3   # meters — stop when LiDAR reads this close
+STOP_DISTANCE    = 1   # meters — stop when LiDAR reads this close
 FORWARD_SPEED    = 0.1   # m/s
 SEARCH_SPIN_SPEED = 0.3  # rad/s
 TURN_KP          = 0.002 # proportional steering gain
